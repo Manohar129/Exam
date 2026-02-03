@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Calculator</title>
     <link rel="stylesheet" href="calculator.css">
@@ -32,17 +31,17 @@
     </div>
     <script>
         
-        const display =document.getElementById('result');
+    const display =document.getElementById('result');
 
-        function addtodisplay(input) {
-        display.value += input;
-        }
-        function calculator() {
-        display.value = eval(display.value);
-        }
-        function Clear11() {
-        display.value = "";
-        }
+    function addtodisplay(input) {
+    display.value += input;
+    }
+    function calculator() {
+    display.value = eval(display.value);
+    } 
+    function Clear11() {  
+    display.value = "";
+    }
     </script>
 </body>
 </html>
